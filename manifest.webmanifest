@@ -1,0 +1,45 @@
+{
+  "name": "Umakant Bangle Store",
+  "short_name": "UMAKANT",
+  "description": "Authentic Bengal Handloom, Darjeeling Tea, Sweets, Spices & Terracotta/Dokra Handicrafts.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#EEF2F9",
+  "theme_color": "#F58C0A",
+  "categories": ["shopping", "lifestyle"],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Build Bangle Set",
+      "short_name": "Build Set",
+      "url": "./index.html#set=open",
+      "icons": [{ "src": "./icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "My Orders",
+      "short_name": "Orders",
+      "url": "./index.html#account=orders",
+      "icons": [{ "src": "./icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

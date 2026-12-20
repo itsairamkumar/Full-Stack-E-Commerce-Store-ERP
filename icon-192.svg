@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFB347"/>
+      <stop offset="55%" stop-color="#F58C0A"/>
+      <stop offset="100%" stop-color="#B4232C"/>
+    </linearGradient>
+  </defs>
+  <rect width="192" height="192" rx="44" fill="url(#bg)"/>
+  <circle cx="96" cy="96" r="70" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="3" stroke-dasharray="10 7"/>
+  <circle cx="96" cy="96" r="54" fill="rgba(255,255,255,0.16)"/>
+  <text x="96" y="122" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="88" fill="#FFFFFF">U</text>
+</svg>
