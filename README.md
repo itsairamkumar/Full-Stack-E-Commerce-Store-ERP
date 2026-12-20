@@ -1,4 +1,4 @@
-# Umakant Bangle Store — E-Commerce Web App & Store ERP
+# Full-stack - E-Commerce Web App & Store ERP
 
 A fast, installable **Progressive Web App (PWA) E-Commerce Storefront & Role-Based Store ERP** built with **Vanilla JavaScript, compiled Tailwind CSS, Google Sheets (Database), and Google Apps Script (REST API)**.
 
@@ -40,4 +40,4 @@ A fast, installable **Progressive Web App (PWA) E-Commerce Storefront & Role-Bas
 ---
 
 ## License
-Private / Commercial Storefront — **Umakant Bangle Store** • Made by [itsairamkumar.com](https://itsairamkumar.com).
+Private / Commercial Storefront - **Umakant Bangle Store** • Made by [itsairamkumar.com](https://itsairamkumar.com).
